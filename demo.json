@@ -1,0 +1,31 @@
+{
+    "Status": [
+        "ACTIVE"
+    ],
+    "Coverence": [
+        {
+            "Sub": [
+                {
+                    "EndDate": [
+                        "2020-06-22"
+                    ],
+                    "Source": [
+                        "Test"
+                    ],
+                    "Id": [
+                        "CovId1"
+                    ],
+                    "Type": [
+                        "CovType1"
+                    ],
+                    "StartDate": [
+                        "2019-06-22"
+                    ],
+                    "Status": [
+                        "ACTIVE"
+                    ]
+                }
+            ]
+        }
+    ]
+}
