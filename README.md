@@ -123,7 +123,7 @@ sub.value:StartDate[0]::DATE AS start_date
  
 ---
  
-## Interview Summary
+## Summary
  
 > "I'd land the raw JSON into a Bronze table as `VARIANT`, then parse it in Silver using Snowflake's colon notation to navigate nested fields. Since each value is wrapped in an array, I use bracket notation (`[0]`) to extract the first element. For the nested `Coverence` and `Sub` arrays, I apply two levels of `LATERAL FLATTEN` to unnest them into a flat, queryable structure, and cast each field to its proper type."
  
